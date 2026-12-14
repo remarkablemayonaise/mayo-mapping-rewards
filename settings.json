@@ -1,0 +1,7 @@
+{
+  "PayoutIntervalInHours": 24,
+  "MayoTokenPerPoint": 0.2,
+  "MaxPayoutOnRun": 10000000,
+  "OverrideFee": false,
+  "OverrideFeeAmount": 500
+}
